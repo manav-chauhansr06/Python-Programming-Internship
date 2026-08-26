@@ -1,0 +1,42 @@
+PERSONAL EXPENSE TRACKER FLOWCHART
+
+START
+  |
+  v
+Display Menu
+  |
+  v
+Enter Choice
+  |
+  +---- 1: Add Expense ----> Validate Amount
+  |                           |
+  |                           v
+  |                       Validate Category
+  |                           |
+  |                           v
+  |                       Store Expense
+  |                           |
+  |                           v
+  |                       Back to Menu
+  |
+  +---- 2: View Expenses ---> Display List + Total
+  |                           |
+  |                           v
+  |                       Back to Menu
+  |
+  +---- 3: Show Summary ----> Category Totals
+  |                           |
+  |                           v
+  |                       Back to Menu
+  |
+  +---- 4: Save Records ----> Write Text File
+  |                           |
+  |                           v
+  |                       Back to Menu
+  |
+  +---- 5: Exit ------------> END
+  |
+  +---- Other -------------> Invalid Choice
+                              |
+                              v
+                          Back to Menu

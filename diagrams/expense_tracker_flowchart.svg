@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1050" viewBox="0 0 900 1050">
+<style>text{font-family:Arial,sans-serif;font-size:20px;fill:#111} .box{fill:#f5f5f5;stroke:#222;stroke-width:2} .line{stroke:#222;stroke-width:2;fill:none} .title{font-size:28px;font-weight:bold}</style>
+<text x="450" y="40" text-anchor="middle" class="title">Personal Expense Tracker Flowchart</text>
+<rect x="330" y="70" width="240" height="55" rx="25" class="box"/><text x="450" y="105" text-anchor="middle">START</text>
+<line x1="450" y1="125" x2="450" y2="165" class="line"/>
+<rect x="300" y="165" width="300" height="65" class="box"/><text x="450" y="205" text-anchor="middle">Display Menu</text>
+<line x1="450" y1="230" x2="450" y2="270" class="line"/>
+<rect x="300" y="270" width="300" height="65" class="box"/><text x="450" y="310" text-anchor="middle">Enter Choice</text>
+<line x1="300" y1="302" x2="150" y2="302" class="line"/><line x1="600" y1="302" x2="750" y2="302" class="line"/>
+<rect x="30" y="350" width="240" height="75" class="box"/><text x="150" y="380" text-anchor="middle">1. Add Expense</text><text x="150" y="407" text-anchor="middle">Validate + Store</text>
+<rect x="330" y="350" width="240" height="75" class="box"/><text x="450" y="380" text-anchor="middle">2. View Expenses</text><text x="450" y="407" text-anchor="middle">List + Total</text>
+<rect x="630" y="350" width="240" height="75" class="box"/><text x="750" y="380" text-anchor="middle">3. Show Summary</text><text x="750" y="407" text-anchor="middle">Category Totals</text>
+<line x1="150" y1="425" x2="150" y2="475" class="line"/><line x1="450" y1="425" x2="450" y2="475" class="line"/><line x1="750" y1="425" x2="750" y2="475" class="line"/>
+<rect x="30" y="475" width="240" height="75" class="box"/><text x="150" y="505" text-anchor="middle">4. Save Records</text><text x="150" y="532" text-anchor="middle">Write Text File</text>
+<rect x="330" y="475" width="240" height="75" class="box"/><text x="450" y="505" text-anchor="middle">5. Exit</text><text x="450" y="532" text-anchor="middle">END</text>
+<rect x="630" y="475" width="240" height="75" class="box"/><text x="750" y="505" text-anchor="middle">Invalid Choice</text><text x="750" y="532" text-anchor="middle">Show Error</text>
+<path d="M150 550 V620 H450 V230" class="line"/>
+<path d="M450 550 V590" class="line"/>
+<path d="M750 550 V620 H450" class="line"/>
+<rect x="300" y="620" width="300" height="65" class="box"/><text x="450" y="660" text-anchor="middle">Back to Menu</text>
+<line x1="450" y1="685" x2="450" y2="725" class="line"/>
+<rect x="330" y="725" width="240" height="55" rx="25" class="box"/><text x="450" y="760" text-anchor="middle">END</text>
+</svg>
